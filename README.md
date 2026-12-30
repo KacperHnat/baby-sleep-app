@@ -50,7 +50,7 @@ Run on 30 December 2026 by the maker of the app, with free tools. They are not a
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/b9c54578c6e77a9b27dafbf2ae2f230c061167222cde6e35880833bfcfc8f780), many antivirus programs | Version 1.6 not scanned yet. Version 1.5 was not flagged as malicious |
+| [VirusTotal](https://www.virustotal.com/gui/file/8056681fb54c774b3293ecf273200ca4acd9a8af967aa88a3d390073ff920fba), many antivirus programs | 0 of 67 flagged the file as malicious |
 | [APKiD](https://github.com/rednaga/APKiD), hidden or disguised code | None found |
 | [Gitleaks](https://github.com/gitleaks/gitleaks), passwords or keys left in the app | None found |
 | [mobsfscan](https://github.com/MobSF/mobsfscan), security review of the code | 4 points to review, explained below |
