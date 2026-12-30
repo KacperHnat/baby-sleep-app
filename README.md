@@ -1,7 +1,9 @@
-<p align="center"><img src="images/icon.png" width="120" alt="A dormouse asleep under a leaf"></p>
+<p align="center"><img src="images/icon.png" width="120" alt="A cartoon baby asleep in a starry sleeping bag"></p>
 <h1 align="center">Baby Sleep</h1>
 <p align="center">A calm sleep, feed and growth tracker for Android. No account and no ads. Your records stay on your phone.</p>
-<p align="center"><a href="https://github.com/KacperHnat/baby-sleep-app/raw/main/baby-sleep.apk"><b>Download version 1.5 for Android</b></a><br>Android 7.0 or newer, less than 1 MB</p>
+<p align="center"><a href="https://github.com/KacperHnat/baby-sleep-app/raw/main/baby-sleep.apk"><b>Download version 1.6 for Android</b></a><br>Android 7.0 or newer, less than 1 MB</p>
+
+> **This is just a fun project made with [Claude](https://claude.ai), Anthropic's AI assistant. It is nothing serious:** not a company, not a medical product, and it comes with no promises. Use it for fun and don't rely on it for your baby's health or safety.
 
 <p align="center"><img src="images/today.png" width="24%" alt="Today: the day drawn as an arch across the sky"> <img src="images/history.png" width="24%" alt="History: sleep per day as bars"> <img src="images/guide.png" width="24%" alt="Guide: a list of topics"> <img src="images/night.png" width="24%" alt="The dark theme at night"></p>
 <p align="center"><sub>Screenshots use sample data.</sub></p>
@@ -14,7 +16,7 @@
 - **Calendar and daily schedule:** plan any day to the minute, with reminders up to 2 days ahead.
 - **Month by month guide:** growth, skills, sleep, feeding, teeth, checkups and UK vaccinations, with links to the NHS, WHO and published research.
 - **Journal:** notes, photos and voice notes.
-- **More than one child,** a dark theme and a Help tab.
+- **More than one child,** swiping between tabs, light by day and dark by night, and a Help tab.
 
 The guide gives typical ranges. It is not medical advice. If something worries you, talk to your health visitor or GP. In an emergency in the UK, call 999.
 
@@ -42,13 +44,13 @@ Your records are kept in the app's private storage on your phone and are never u
 
 It does not ask for your location, contacts, calls, messages or camera.
 
-## Safety checks on version 1.5
+## Safety checks on version 1.6
 
 Run on 30 December 2026 by the maker of the app, with free tools. They are not a certificate, and Google has not reviewed this app.
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/b9c54578c6e77a9b27dafbf2ae2f230c061167222cde6e35880833bfcfc8f780), many antivirus programs | None flagged the file as malicious |
+| [VirusTotal](https://www.virustotal.com/gui/file/b9c54578c6e77a9b27dafbf2ae2f230c061167222cde6e35880833bfcfc8f780), many antivirus programs | Version 1.6 not scanned yet. Version 1.5 was not flagged as malicious |
 | [APKiD](https://github.com/rednaga/APKiD), hidden or disguised code | None found |
 | [Gitleaks](https://github.com/gitleaks/gitleaks), passwords or keys left in the app | None found |
 | [mobsfscan](https://github.com/MobSF/mobsfscan), security review of the code | 4 points to review, explained below |
@@ -68,13 +70,14 @@ It also listed general suggestions, such as detecting modified phones, which thi
 To check that your download is the original file, compare its SHA-256:
 
 ```
-b9c54578c6e77a9b27dafbf2ae2f230c061167222cde6e35880833bfcfc8f780
+8056681fb54c774b3293ecf273200ca4acd9a8af967aa88a3d390073ff920fba
 ```
 
 The signing certificate's SHA-256 is `49913ad438993be5239ec079b69975009e8634bb7d0e81b7645a484e0c031581`.
 
 ## Versions
 
+- **1.6:** a cartoon baby, a calmer main page, a Baby tab, settings behind the gear, swiping, a moving sky, and light and dark by the clock.
 - **1.5:** new look, Help tab, updates inside the app.
 - **1.4:** Guide opens as a list of topics.
 - **1.3:** journal with photos and voice notes, links to expert sources.
