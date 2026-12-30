@@ -44,10 +44,11 @@ It does not ask for your location, contacts, calls, messages or camera.
 
 ## Safety checks on version 1.5
 
-Run on 30 December 2026 by the maker of the app, with free, open tools. They are not a certificate, and Google has not reviewed this app.
+Run on 30 December 2026 by the maker of the app, with free tools. They are not a certificate, and Google has not reviewed this app.
 
 | Check | Result |
 |---|---|
+| [VirusTotal](https://www.virustotal.com/gui/file/b9c54578c6e77a9b27dafbf2ae2f230c061167222cde6e35880833bfcfc8f780), many antivirus programs | None flagged the file as malicious |
 | [APKiD](https://github.com/rednaga/APKiD), hidden or disguised code | None found |
 | [Gitleaks](https://github.com/gitleaks/gitleaks), passwords or keys left in the app | None found |
 | [mobsfscan](https://github.com/MobSF/mobsfscan), security review of the code | 4 points to review, explained below |
