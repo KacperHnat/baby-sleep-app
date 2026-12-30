@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "notes": "a cartoon baby, a calmer main page, swiping between tabs and a moving sky",
+ "versionCode": 8,
+ "versionName": "1.7",
+ "notes": "a moving sky on every tab, and Help is now behind the gear",
  "file": "baby-sleep.apk",
- "sha256": "8056681fb54c774b3293ecf273200ca4acd9a8af967aa88a3d390073ff920fba"
+ "sha256": "aaff2e032cc2edbcb19c56578098e90a2a2bdedc730cf45d5490e4afb31cfd5f"
 }
