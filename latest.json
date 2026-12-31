@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "1.10",
- "notes": "remove any child, or delete a child for good",
+ "versionCode": 13,
+ "versionName": "1.11",
+ "notes": "new name, Starry Baby; share with the other parent, nappies, medicine, temperature, sounds, lock screen timer and widget",
  "file": "baby-sleep.apk",
- "sha256": "c6498855a8f1be8e566eaf7fe289cd43c9c794944b622c49132557d5e2fa6682"
+ "sha256": "32e45a489c2a853a767eef52a7df3c68e83d1af632009215f1e9c5c9bb85e276"
 }
