@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "1.9",
- "notes": "report a bug or suggest a feature from Settings",
+ "versionCode": 11,
+ "versionName": "1.10",
+ "notes": "remove any child, or delete a child for good",
  "file": "baby-sleep.apk",
- "sha256": "d0958d12044cae10fcd8de7980e0686959ce2604734c14fb84272cbed0bc59f0"
+ "sha256": "c6498855a8f1be8e566eaf7fe289cd43c9c794944b622c49132557d5e2fa6682"
 }
