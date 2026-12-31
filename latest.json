@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
- "notes": "a button in Settings to share the app",
+ "versionCode": 10,
+ "versionName": "1.9",
+ "notes": "report a bug or suggest a feature from Settings",
  "file": "baby-sleep.apk",
- "sha256": "4a9ee40b5ce214d51d93cca57aa61067f7316db82d608df42d3748d0e2b27768"
+ "sha256": "d0958d12044cae10fcd8de7980e0686959ce2604734c14fb84272cbed0bc59f0"
 }
