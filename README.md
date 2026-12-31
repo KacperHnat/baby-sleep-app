@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="120" alt="A cartoon baby asleep in a starry sleeping bag"></p>
 <h1 align="center">Baby Sleep</h1>
 <p align="center">A calm sleep, feed and growth tracker for Android. No account and no ads. Your records stay on your phone.</p>
-<p align="center"><a href="https://github.com/KacperHnat/baby-sleep-app/raw/main/baby-sleep.apk"><b>Download version 1.9 for Android</b></a><br>Android 7.0 or newer, less than 1 MB</p>
+<p align="center"><a href="https://github.com/KacperHnat/baby-sleep-app/raw/main/baby-sleep.apk"><b>Download version 1.10 for Android</b></a><br>Android 7.0 or newer, less than 1 MB</p>
 
 > **This is just a fun project made with [Claude](https://claude.ai), Anthropic's AI assistant. It is nothing serious:** not a company, not a medical product, and it comes with no promises. Use it for fun and don't rely on it for your baby's health or safety.
 
@@ -44,13 +44,13 @@ Your records are kept in the app's private storage on your phone and are never u
 
 It does not ask for your location, contacts, calls, messages or camera.
 
-## Safety checks on version 1.9
+## Safety checks on version 1.10
 
-Run on 30 December 2026 by the maker of the app, with free tools. They are not a certificate, and Google has not reviewed this app.
+Run on 31 December 2026 by the maker of the app, with free tools. They are not a certificate, and Google has not reviewed this app.
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/d0958d12044cae10fcd8de7980e0686959ce2604734c14fb84272cbed0bc59f0), many antivirus programs | 0 of 66 flagged the file as malicious |
+| [VirusTotal](https://www.virustotal.com/gui/file/c6498855a8f1be8e566eaf7fe289cd43c9c794944b622c49132557d5e2fa6682), many antivirus programs | 0 of 67 flagged the file as malicious |
 | [APKiD](https://github.com/rednaga/APKiD), hidden or disguised code | None found |
 | [Gitleaks](https://github.com/gitleaks/gitleaks), passwords or keys left in the app | None found |
 | [mobsfscan](https://github.com/MobSF/mobsfscan), security review of the code | 4 points to review, explained below |
@@ -70,13 +70,14 @@ It also listed general suggestions, such as detecting modified phones, which thi
 To check that your download is the original file, compare its SHA-256:
 
 ```
-d0958d12044cae10fcd8de7980e0686959ce2604734c14fb84272cbed0bc59f0
+c6498855a8f1be8e566eaf7fe289cd43c9c794944b622c49132557d5e2fa6682
 ```
 
 The signing certificate's SHA-256 is `49913ad438993be5239ec079b69975009e8634bb7d0e81b7645a484e0c031581`.
 
 ## Versions
 
+- **1.10:** any child can be removed and brought back, or deleted for good after a typed confirmation.
 - **1.9:** Report a bug and Suggest a feature, in Settings.
 - **1.8:** a button in Settings to share the link to the app.
 - **1.7:** a moving sky on every tab, Help behind the gear, Journal and Guide swapped.
