@@ -1,7 +1,7 @@
 <p align="center"><img src="images/icon.png" width="120" alt="A cartoon baby asleep in a starry sleeping bag"></p>
 <h1 align="center">Starry Baby</h1>
 <p align="center">A calm sleep, feed and growth tracker for Android. No ads. Your records stay on your phone unless you choose to share a child.<br>Called Baby Sleep up to version 1.10.</p>
-<p align="center"><a href="https://github.com/KacperHnat/baby-sleep-app/raw/main/baby-sleep.apk"><b>Download version 1.11 for Android</b></a><br>Android 7.0 or newer, less than 1 MB</p>
+<p align="center"><a href="https://github.com/KacperHnat/baby-sleep-app/raw/main/baby-sleep.apk"><b>Download version 1.12 for Android</b></a><br>Android 7.0 or newer, less than 1 MB</p>
 
 > **This is just a fun project made with [Claude](https://claude.ai), Anthropic's AI assistant. It is nothing serious:** not a company, not a medical product, and it comes with no promises. Use it for fun and don't rely on it for your baby's health or safety.
 
@@ -12,7 +12,7 @@
 
 - **Sleep:** one tap when your baby falls asleep and one when they wake, with interruptions, history and statistics.
 - **Next nap and bedtime:** an estimate that starts from typical ranges for the age and learns from your own records.
-- **Feeds and nappies:** breast, bottle and solids, wet and dirty.
+- **Feeds and nappies:** breast (left or right), bottle and solids, wet and dirty.
 - **Medicine and temperature:** what was given and when, with the NHS advice for a high or low temperature at your baby's age. It never works out doses.
 - **Summary for a visit:** one page for the doctor or health visitor, to show or print.
 - **Sounds:** lullabies, white noise, rain and more, with a timer that fades out. They keep playing with the screen off.
@@ -57,13 +57,13 @@ Apart from Google Drive sharing, the app goes online only to look in this reposi
 
 It does not ask for your location, contacts, calls, messages or camera.
 
-## Safety checks on version 1.11
+## Safety checks on version 1.12
 
-Run on 31 December 2026 by the maker of the app, with free tools. They are not a certificate, and Google has not reviewed this app.
+Run on 1 January 2027 by the maker of the app, with free tools. They are not a certificate, and Google has not reviewed this app.
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/32e45a489c2a853a767eef52a7df3c68e83d1af632009215f1e9c5c9bb85e276), many antivirus programs | 0 of 66 flagged the file as malicious |
+| [VirusTotal](https://www.virustotal.com/gui/file/2bfbc7b6ec55f3960b8f36479130d27532ac394465b645e2ee786681422bedd4), many antivirus programs | 0 of 66 flagged the file as malicious |
 | [APKiD](https://github.com/rednaga/APKiD), hidden or disguised code | None found |
 | [Gitleaks](https://github.com/gitleaks/gitleaks), passwords or keys left in the app | 1 found, left in on purpose, explained below |
 | [mobsfscan](https://github.com/MobSF/mobsfscan), security review of the code | 4 points to review, explained below |
@@ -89,13 +89,14 @@ It also listed general suggestions, such as detecting modified phones, which thi
 To check that your download is the original file, compare its SHA-256:
 
 ```
-32e45a489c2a853a767eef52a7df3c68e83d1af632009215f1e9c5c9bb85e276
+2bfbc7b6ec55f3960b8f36479130d27532ac394465b645e2ee786681422bedd4
 ```
 
 The signing certificate's SHA-256 is `49913ad438993be5239ec079b69975009e8634bb7d0e81b7645a484e0c031581`.
 
 ## Versions
 
+- **1.12:** choose left or right for a breast feed. Sharing no longer stops for both parents when one phone stays closed for 14 days.
 - **1.11:** new name, Starry Baby. Share a child with the other parent, nappies, medicine and temperature, a summary for the doctor, sounds and music, a lock screen timer, a widget, and a credits page.
 - **1.10:** any child can be removed and brought back, or deleted for good after a typed confirmation.
 - **1.9:** Report a bug and Suggest a feature, in Settings.

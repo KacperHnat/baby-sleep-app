@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "1.11",
- "notes": "new name, Starry Baby; share with the other parent, nappies, medicine, temperature, sounds, lock screen timer and widget",
+ "versionCode": 14,
+ "versionName": "1.12",
+ "notes": "left or right for breast feeds, and a fix for sharing",
  "file": "baby-sleep.apk",
- "sha256": "32e45a489c2a853a767eef52a7df3c68e83d1af632009215f1e9c5c9bb85e276"
+ "sha256": "2bfbc7b6ec55f3960b8f36479130d27532ac394465b645e2ee786681422bedd4"
 }
